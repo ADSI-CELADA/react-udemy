@@ -9,7 +9,8 @@ import './index.css'
 // import './bases/06-obj-destructuring'
 // import './bases/07-array-destructuring'
 // import './bases/tarea'
-import './bases/08-imp-exp'
+// import './bases/08-imp-exp'
+import './bases/09-promises'
 
 
 createRoot(document.getElementById('root')!).render(

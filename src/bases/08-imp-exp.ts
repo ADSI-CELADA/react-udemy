@@ -9,7 +9,6 @@ const getHeroById = (id: number): Hero | undefined => {
 console.log(getHeroById(3));
 
 // Tarea
-
 const getHeroesByOwners = (value: Owner): Hero[] | undefined => heroes.filter(hero => hero.owner === value);
 
 console.log(getHeroesByOwners("Marvel"));
