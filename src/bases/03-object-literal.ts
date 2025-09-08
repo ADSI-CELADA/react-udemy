@@ -1,6 +1,6 @@
 interface Person {
     name : string;
-    lastname: string;
+    lastname: string; 
     age : number;
 }
 
