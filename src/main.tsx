@@ -11,7 +11,8 @@ import './index.css'
 // import './bases/tarea'
 // import './bases/08-imp-exp'
 //import './bases/09-promises'
-import './bases/10-fetch-api'
+// import './bases/10-fetch-api'
+import './bases/11-async-await'
 
 
 createRoot(document.getElementById('root')!).render(
