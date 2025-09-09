@@ -10,7 +10,8 @@ import './index.css'
 // import './bases/07-array-destructuring'
 // import './bases/tarea'
 // import './bases/08-imp-exp'
-import './bases/09-promises'
+//import './bases/09-promises'
+import './bases/10-fetch-api'
 
 
 createRoot(document.getElementById('root')!).render(
